@@ -1,0 +1,17 @@
+//for-of
+let arr=[2,4,6,8,10];
+for(let item of arr){
+    console.log(`multiples of 2:${item*2}`);
+}
+
+//for-in
+let obj={
+    name:"rahul",
+    gendermale:true,
+    favcolour:"white",
+    skill:"mern stack"
+}
+
+for(let item in obj){
+    console.log(`my object value is : ${obj[item]}`);
+}
